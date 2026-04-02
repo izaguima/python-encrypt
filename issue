@@ -1,0 +1,10 @@
+# Improve file splitting and input validation in script
+
+The current script has potential issues with input validation and edge cases:
+
+It does not validate if the count is a valid positive integer
+The split logic may behave unexpectedly for small datasets
+No error handling for invalid paths or empty directories
+No feedback to the user about the process
+
+The goal is to improve robustness and make the script more production-ready.
